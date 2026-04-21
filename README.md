@@ -50,6 +50,9 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jmanish45&layout=compact&theme=github_dark)
 
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=jmanish45)
+
+
 ---
 
 ## Let’s Connect
