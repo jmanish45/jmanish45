@@ -129,12 +129,6 @@ philosophy:  "Deep understanding & correctness over chasing tools or trends."
 ### Live Telemetry & Stats
 
 <div align="center">
-
-<!-- ACTIVITY GRAPH -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jmanish45&bg_color=0d1117&color=38bdf8&line=818cf8&point=34d399&area=true&area_color=1e293b&hide_border=true&custom_title=Manish's%20Contribution%20Activity" width="96%" alt="GitHub Activity Graph" />
-
-<br /><br />
-
 <!-- STATS & LANGUAGES SIDE BY SIDE -->
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=jmanish45&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=c9d1d9&ring_color=34d399" alt="GitHub Stats" />
 &nbsp;
